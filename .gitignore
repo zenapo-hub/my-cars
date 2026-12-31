@@ -1,0 +1,21 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager (the app has no external dependencies)
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Personal signing: never commit a Personal Team selection
+# (project.pbxproj is committed, but DEVELOPMENT_TEAM must stay out of it)
